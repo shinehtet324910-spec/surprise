@@ -1,0 +1,290 @@
+
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Baby ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+  background: linear-gradient(135deg,#ffb6c1,#ff69a6,#ffc0cb);
+  overflow: hidden;
+  text-align: center;
+}
+
+.heart {
+  position: fixed;
+  top: -30px;
+  color: white;
+  animation: fall linear infinite;
+  pointer-events: none;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+  }
+}
+
+.card {
+  width: 88%;
+  max-width: 390px;
+  padding: 30px 20px;
+  border-radius: 25px;
+  background: rgba(255,255,255,0.88);
+  box-shadow: 0 10px 35px #d94d8050;
+  position: relative;
+  z-index: 2;
+}
+
+h2 {
+  color: #e83e79;
+  font-size: 23px;
+  line-height: 1.7;
+}
+
+p {
+  color: #a52d5b;
+  font-size: 19px;
+  line-height: 1.8;
+}
+
+.emoji {
+  font-size: 65px;
+  margin: 10px;
+}
+
+button {
+  border: none;
+  padding: 13px 30px;
+  margin: 10px;
+  border-radius: 30px;
+  background: #ff4081;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px #ff8bb2;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+.no {
+  background: #999;
+}
+
+.step {
+  display: none;
+}
+
+.step.active {
+  display: block;
+}
+
+.small {
+  font-size: 14px;
+  color: #d66a91;
+}
+</style>
+</head>
+
+<body>
+<audio id="bgm" src="./music.mp3" loop preload="auto"></audio>
+<div class="card">
+
+  <!-- အဆင့် ၁ -->
+  <div class="step active" id="step1">
+
+    <div class="emoji">🥺💗</div>
+
+    <h2>
+      Baby လေး ကို့ကိုစိတ်မဆိုးပါနဲ့တော့နော်
+    </h2>
+
+    <button onclick="nextStep(2)">
+      ရှေ့ဆက်ရန် ❤️
+    </button>
+
+  </div>
+
+
+  <!-- အဆင့် ၂ -->
+  <div class="step" id="step2">
+
+    <div class="emoji">🥹💕</div>
+
+    <h2>
+      Baby လေးစိတ်ဆိုးရင် ကို့မှာ
+      ပြာယာခတ်နေမိလို့ပါ🥺
+    </h2>
+
+    <button onclick="nextStep(3)">
+      နောက်တစ်ဆင့် 💗
+    </button>
+
+  </div>
+
+
+  <!-- အဆင့် ၃ -->
+  <div class="step" id="step3">
+
+    <div class="emoji">🥀❤️</div>
+
+    <h2>
+      ရွှေစိတ်တော်ညိုးနွမ်းမှုမှ
+      ပြေပျောက်ပါတော့နော်
+    </h2>
+
+    <p>
+      ကို့ကို ခွင့်လွှတ်ပေးမှာလား Baby 🥺
+    </p>
+
+    <button onclick="nextStep(4)">
+      အင်း ❤️
+    </button>
+
+    <button class="no" onclick="sayNo()">
+      ဟအင်း 🥺
+    </button>
+
+    <p id="noText" class="small"></p>
+
+  </div>
+
+
+  <!-- အဆင့် ၄ -->
+  <div class="step" id="step4">
+
+    <div class="emoji">💝💖💝</div>
+
+    <!-- ကိုယ်ပိုင်စာသားကို ဒီနေရာမှာ ထည့်ပါ -->
+
+    <h2>
+      ဒီနေရာမှာ ကိုBaby ကို့ကို စိတ်ဆိုးပြေပြီပေါ့နော်😁
+ခလေးမရယ် ကိုခလေးကို တကယ် အမြတ်တနိုးနဲ့ အလေးအနက်ထားတာပါ...
+အတိတ်ဆိုတဲ့အရာကိုတော့ ကိုလဲ မပြင်ပေးနိုင်ဘူးလေ အဲ့တာကိုလဲ ခလေးနားလည်မှာပါ.....
+ Baby ငိုတာကို ကိုမကြည့်ရက်ဘူး....
+မကြည့်ရက်တဲ့ ကြားထဲက ကို့ကြောင့်ဖြစ်တဲ့အရာဆိုတော့ ဒီလူကြီးခဗျာ ပိုရင်နာရတော့ပေါ့ baby ရယ်...
+အဲ့တော့..... အရင်ကဖြစ်ခဲ့တဲ့အရာထပ် နောင်မှာ ကိုကbaby အပေါ် ဘယ်လိုကြင်ကြင်နာနာ ထားမလဲ ဆိုတာကို ကြည့်ပြီး ကို့အနားမှာ ပျော်ရွှင်ကြည်နူးမှုအပြည့်နဲ့ အမြဲနေပေးပါနော်.....😘💐🫶ယ်ပိုင်စာသား ထည့်ပါနော် ❤️
+    </h2>
+
+    <p>
+      ကိုယ့် Baby လေးကို အရမ်းချစ်တယ် 💗
+    </p>
+
+    <div class="emoji">😘🫶</div>
+
+  </div>
+
+</div>
+
+
+<script>
+
+// အဆင့်တစ်ဆင့်ကနေ နောက်တစ်ဆင့်သို့
+function nextStep(number) {
+
+  document.querySelectorAll(".step").forEach(step => {
+    step.classList.remove("active");
+  });
+
+  document.getElementById("step" + number)
+    .classList.add("active");
+
+}
+
+
+// ဟအင်း ခလုတ် နှိပ်သည့်အကြိမ်ရေ
+let noCount = 0;
+
+function sayNo() {
+
+  noCount++;
+
+  const noText = document.getElementById("noText");
+  const noButton = document.querySelector(".no");
+
+  if (noCount === 1) {
+
+    noText.innerText =
+      "ဟာမရဘူး စိတ်ဆိုးပြေပါခလေးရဲ့🥺";
+
+  }
+
+  else if (noCount === 2) {
+
+    noText.innerText =
+      "ကိုကို တောင်းဆိုနေတာပါခလေးရယ်😭";
+
+  }
+
+  else if (noCount === 3) {
+
+    noText.innerText =
+      "မရဘူးလို့ baby lay😭💔";
+
+  }
+
+  else {
+
+    noButton.style.display = "none";
+
+    noText.innerText =
+      "အခုတော့ အင်း လေးပဲ နှိပ်တော့နော် Baby 🥺❤️";
+
+  }
+
+}
+
+
+// နှလုံးလေးတွေ ကျလာစေရန်
+function createHeart() {
+
+  const heart = document.createElement("div");
+
+  heart.className = "heart";
+  heart.innerHTML = "♥";
+
+  heart.style.left =
+    Math.random() * 100 + "vw";
+
+  heart.style.fontSize =
+    (12 + Math.random() * 20) + "px";
+
+  heart.style.animationDuration =
+    (4 + Math.random() * 5) + "s";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 9000);
+
+}
+
+setInterval(createHeart, 300);
+// Music အလိုအလျောက် ထပ်ခါထပ်ခါဖွင့်ရန်
+const music = document.getElementById("bgm");
+
+music.volume = 1;
+
+document.addEventListener("click", function() {
+
+    music.play().catch(error => {
+        console.log("Music Error:", error);
+    });
+
+}, true);
+</script>
+</body>
+</html>
